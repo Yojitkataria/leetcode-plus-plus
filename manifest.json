@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode++",
+  "version": "0.1.0",
+  "description": "Enhances LeetCode with celebrations and smart features.",
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/success.gif",
+        "assets/success.mp3"
+      ],
+      "matches": ["https://leetcode.com/*"]
+    }
+  ]
+}
