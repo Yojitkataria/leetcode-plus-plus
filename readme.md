@@ -26,5 +26,13 @@ A Chrome extension that enhances LeetCode with:
 - [ ] Smart problem suggestions
 
 ## Contributing
-PRs and ideas are welcome.  
-This project is under active development.
+Contributions are welcome!
+
+Good areas to start:
+- UI / UX improvements
+- Settings panel
+- Dark / light mode support
+- Data tooling
+
+Check the `good first issue` label to get started.
+
